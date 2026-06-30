@@ -130,6 +130,9 @@ bundled tasks and the arguments they expect:
 | `data/Solubility/`      | `classification` | `2`            | `accuracy`  |
 | `data/EC/`              | `annotation`     | `585`          | `fmax`      |
 
+
+Please download the complete datasets from Zenodo (https://doi.org/10.5281/zenodo.20935926). This repository only provides the data in `data/Thermostability` as an example.
+
 ## Running
 
 `model/train.py` initializes a `torch.distributed` process group at import time and reads
