@@ -210,8 +210,6 @@ If you use this code or ProBEiT in your work, please cite the paper. BibTeX will
 
 ## Acknowledgements
 
-This implementation builds on:
-
-- TorchScale / BEiT-3 multiway encoder design.
-- ESM-2 via Hugging Face `transformers`.
-- Hugging Face `evaluate`, vendored under `model/evaluate-main/` for local metric loading.
+- Portions of this code were adapted from [TorchScale](https://github.com/microsoft/torchscale) (MIT), [ESM](https://github.com/facebookresearch/esm) (MIT), and [TorchDrug](https://github.com/DeepGraphLearning/torchdrug) (Apache-2.0).
+- ESM-2 is loaded via Hugging Face Transformers; Evaluate is vendored under `model/evaluate-main/`.
+- See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) for details.

@@ -1,3 +1,9 @@
+# Portions of this file are derived from TorchScale Github: https://github.com/microsoft/torchscale
+# The original code is licensed under the MIT License.
+# MIT License
+# 
+# Copyright (c) Microsoft Corporation.
+
 import math
 import copy
 

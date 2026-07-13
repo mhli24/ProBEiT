@@ -83,10 +83,22 @@ def loadmetric(task):
         def compute_metrics(eval_pred):
             predictions, labels = eval_pred
             return metric.compute(predictions=predictions, references=labels)
+
+    # Derived from Saprot Github: https://github.com/westlake-repl/SaProt/
+    # 
+    # Copyright (c) 2023 westlake-repl
+    # License: MIT License
+    #
+    # Inspired by Saprot, we use the F1 score with the optimal threshold for the annotation task. 
     if task == 'annotation':
         def compute_metrics(eval_pred):
             pred, target = eval_pred
             pred, target = torch.tensor(pred).squeeze(), torch.tensor(target).squeeze()
+
+            # Copied from TorchDrug Github: https://github.com/DeepGraphLearning/torchdrug
+            #
+            # Copyright (c) 2021 MilaGraph
+            # License: Apache-2.0
             """
                 F1 score with the optimal threshold, Copied from TorchDrug.
 

@@ -1,3 +1,9 @@
+# Portions of this file are derived from TorchScale Github: https://github.com/microsoft/torchscale
+# The original code is licensed under the MIT License.
+# MIT License
+# 
+# Copyright (c) Microsoft Corporation.
+
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
@@ -149,6 +155,10 @@ def _get_large_config(
         img_size=tokenizer_esm.vocab_size,
     )
 
+# Copied from ESM Github: https://github.com/facebookresearch/esm
+#
+# Copyright (c) Meta Platforms, Inc. and affiliates
+# License: MIT License
 def gelu(x):
     """
     This is the gelu implementation from the original ESM repo. Using F.gelu yields subtly wrong results.
